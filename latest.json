@@ -1,19 +1,19 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "notes": "Windows-Installer aus der CI. Das macOS-Paket wird lokal gebaut und hier nachgereicht.",
-  "pub_date": "2026-12-10T16:11:29Z",
+  "pub_date": "2026-12-10T22:38:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czR1Zmttb0VQTXAzTXlFN3IrZ01yZENxL0hiZXpJb3dZQUhMNTdsVzJvRDBHN24vdU16c0R3Mm9oVDRBRC9xSWlUWitJd3ppZFRnZ0U4NGRNYnBMQkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4Mzg0CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKeTczTkd1T1E2enYxVkRESXg3OU9rZTREZVNNMGdLU1djN3RHZldKV050ZjFCRkplblpDNHB4NzFGSXN1YWZqTDJQSUJFRU1TQkpPS2dpRHhJMmZ6QVE9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.4.0/KMT%20Messsoftware_0.4.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czdxTW9OL3phSllQbTZNdno4LzZKVUZWMHNzWWUvY1oyalltZGVaSk5jdDhBZ2xIOXlDNTZ5N2UyaDNqZEt1T1gzYTBRM0hCSThYQ3ZLNlh1RXhlUVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQyMjI4CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKcjQrTG9IQ3JYRnRuMzVtZDBPWWQ4R21IWGpFRG9kQlA0TjdCaVhMVmhDL1hscHBGZWFYNTJlVWE0MVFLTmRrcjRNaXBUVFgzbzREUDdrS0pVMkJ4QWc9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.5.0/KMT%20Messsoftware_0.5.0_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czRHSVFuUHhDaWdNQjBPOTFveTZNd3JneDkxWWt4d2ZBZ2tlYlhjWnZESEE0QVlBWCtyVWU0cXVIMm91RXJQZnV1RWJMVWgxV2pObUJmUFgva2FDWHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE5MDgzCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKTjNnNWtsQnJtdHpjZER2RzNIczRlK0ZtdHljQXRlSE9wOHZOaThlYmdGdG1Uc3ZWOGhuNDRCSUl3dm4vREV0Q3RJRU1oREFJYXcrZ0hMYnFjZFQwQ1E9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.4.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3c3hPcDhQMVJNR245eXcyZkpyUUVKQy9weFFZd2U4cjZTK0VaMHZKTXZrQkcwc05EOXJsTVd4UENOdGxoR283QkRUbjZDbTI2TFh0MFRoWUFhbGFsNUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQyMzEyCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKMFNxb1ZPVDE3NnVsNjRQV3poQUprTm4rN1FPS1JJZ3hQSzBDQTVpYW1xSDRlZUNMa1hRSTNuUCt5RjdacTIvRFpHRkRiTCtHcWxmWUpPS1RZWEg2QWc9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.5.0/KMT%20Messsoftware.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czRHSVFuUHhDaWdNQjBPOTFveTZNd3JneDkxWWt4d2ZBZ2tlYlhjWnZESEE0QVlBWCtyVWU0cXVIMm91RXJQZnV1RWJMVWgxV2pObUJmUFgva2FDWHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE5MDgzCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC40LjAKTjNnNWtsQnJtdHpjZER2RzNIczRlK0ZtdHljQXRlSE9wOHZOaThlYmdGdG1Uc3ZWOGhuNDRCSUl3dm4vREV0Q3RJRU1oREFJYXcrZ0hMYnFjZFQwQ1E9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.4.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3c3hPcDhQMVJNR245eXcyZkpyUUVKQy9weFFZd2U4cjZTK0VaMHZKTXZrQkcwc05EOXJsTVd4UENOdGxoR283QkRUbjZDbTI2TFh0MFRoWUFhbGFsNUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQyMzEyCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKMFNxb1ZPVDE3NnVsNjRQV3poQUprTm4rN1FPS1JJZ3hQSzBDQTVpYW1xSDRlZUNMa1hRSTNuUCt5RjdacTIvRFpHRkRiTCtHcWxmWUpPS1RZWEg2QWc9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.5.0/KMT%20Messsoftware.app.tar.gz"
     }
   }
 }
