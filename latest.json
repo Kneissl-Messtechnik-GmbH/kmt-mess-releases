@@ -1,19 +1,19 @@
 {
-  "version": "0.8.0",
-  "notes": "Windows-Installer aus der CI. Das macOS-Paket wird lokal gebaut und hier nachgereicht.",
-  "pub_date": "2026-12-12T14:37:20Z",
+  "version": "0.9.0",
+  "notes": "- Neue Versionen meldet ein grüner Knopf „Update“ oben rechts neben dem\n  Zahnrad. Ein Klick zeigt, was neu ist; „Jetzt aktualisieren“ lädt das Update\n  und startet das Programm neu.\n- Gesucht wird beim Start und danach alle vier Stunden, auch wenn das Programm\n  den ganzen Tag läuft.",
+  "pub_date": "2026-12-12T16:01:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czluZGNqclhLaUpFZ2Qyamh4a1JuUjY1ekNzYkJ2OXhFUTh6dFc5dm9kbksrWHVvM3RqczRlMkJrYkJ4bE42c3I4L0lYYTVtT1ZTVHc3eDFWblk1UGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg2MTIwCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjAKa2VCdXRhS0lnRmo1RkVRbk9EdXBJN29OVjdXWVF5Vys3bUlwRHNXTWZ3SXBHcFhjeVU0dGQwTnRrQ0NOcEU1OFBuQmh6VW5QU0dXc0tEakxSK1ZTQkE9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.8.0/KMT%20Messsoftware_0.8.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3c3cxQVpCNWowYkhUYVE5bDczNDZ5TnF3eG1WUmpOdjg1bGtqbHNENzNCRGE0QTYyQ2VGWW5iUjdGL1BoTjdFczFJZzhoTHlJZDZCblJmTHpraGhoMVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxMjA4CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKZEFHekJ5NHMzdW85RkpGNGZ1TnZ2dW5MV3Z1WGJoM2czSVdXRjFYVmZGam1Gcy80SUVkbGtvZFhOUk8zZGZsOFE4a2FFYTg3bW15S0piYlpjWFkzQ0E9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.9.0/KMT%20Messsoftware_0.9.0_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3c3dCUjRZN280Y0t0RTZQZUhYZ2lBalJRUHA0cnJqZTE1a0VuUnhYd21JeGFFellQaUFvcVkrbDUrVU1DNmc2ZDJNeloyMng1aytWcGJNZWRqUkE1ZEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg2MjI1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC44LjAKa0VzMWZHejl1aDBxc3F6M002clR0b3ZFZEhuVlk3ZkJyd1lRQ3ZTQXdaaGVRY0UvU2VDOUMwSVY5SU9PSGdsaXNoTGRiOTVkdWM5WWpVZUdFS0svREE9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.8.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czNjeEJsWEJRbFQzc1Jkb2MrMlZsTUdVMkloejdtOVZHbVBXVXVLWEdHb090OEt6elRyeGRsdHZaaHdzdzhNaTdnQXdpOEhRTDRCRGQxaWJvWnBQaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxMzA3CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKS1hqNlZjdVAwKzQzTUlNQUsvd3UveVo1SHFoWmc2Mi9WT1czL1hyRWpFVWtia3dHdG5CaDFzUXZ6QmFsbHlaRjlwbDJ3UFczNEx4ZkJTVlFqNkRwQ1E9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.9.0/KMT%20Messsoftware.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3c3dCUjRZN280Y0t0RTZQZUhYZ2lBalJRUHA0cnJqZTE1a0VuUnhYd21JeGFFellQaUFvcVkrbDUrVU1DNmc2ZDJNeloyMng1aytWcGJNZWRqUkE1ZEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg2MjI1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC44LjAKa0VzMWZHejl1aDBxc3F6M002clR0b3ZFZEhuVlk3ZkJyd1lRQ3ZTQXdaaGVRY0UvU2VDOUMwSVY5SU9PSGdsaXNoTGRiOTVkdWM5WWpVZUdFS0svREE9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.8.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czNjeEJsWEJRbFQzc1Jkb2MrMlZsTUdVMkloejdtOVZHbVBXVXVLWEdHb090OEt6elRyeGRsdHZaaHdzdzhNaTdnQXdpOEhRTDRCRGQxaWJvWnBQaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxMzA3CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKS1hqNlZjdVAwKzQzTUlNQUsvd3UveVo1SHFoWmc2Mi9WT1czL1hyRWpFVWtia3dHdG5CaDFzUXZ6QmFsbHlaRjlwbDJ3UFczNEx4ZkJTVlFqNkRwQ1E9PQo=",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.9.0/KMT%20Messsoftware.app.tar.gz"
     }
   }
 }
