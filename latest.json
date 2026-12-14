@@ -1,19 +1,19 @@
 {
-  "version": "0.9.0",
-  "notes": "- Neue Versionen meldet ein grüner Knopf „Update“ oben rechts neben dem\n  Zahnrad. Ein Klick zeigt, was neu ist; „Jetzt aktualisieren“ lädt das Update\n  und startet das Programm neu.\n- Gesucht wird beim Start und danach alle vier Stunden, auch wenn das Programm\n  den ganzen Tag läuft.",
-  "pub_date": "2026-12-12T16:01:52Z",
+  "version": "0.10.0",
+  "notes": "- **Mehrere Abstände auf einen Rutsch:** Mit „Abstand“ ist das erste\n  angeklickte Element die Referenz. Jedes weitere Element bekommt sofort\n  seinen Abstand zu ihr – etwa die Unterkante und dann alle Bohrungen.\n  Fertig mit Rechtsklick, Enter oder einem Klick auf das letzte Maß.\n- Am gewählten Maß stellt man wie gewohnt Mitte, Min. oder Max. ein und\n  dazu, wie die ganze Reihe misst: „Zur Referenz“ (jedes Maß von der\n  Referenz) oder „Hintereinander“ (von Element zu Element).\n- **Einmessen per Klick:** „Zwei Striche“ – auf dieselbe Kante zweier\n  Striche klicken und ihren Abstand eintragen. „Kreis“ – einmal auf den Rand\n  eines Prüfkreises klicken und den Durchmesser eintragen, gern mit allen\n  Stellen vom Schein (z. B. 4,999982). Die Kante wird dabei immer genau\n  gesucht, auch ohne Kantenerfassung.\n- Behoben: Stellt man ein Maß bei offener Toleranz auf Min. oder Max., schlägt\n  das Soll-Feld jetzt das neue Maß vor statt des alten.",
+  "pub_date": "2026-12-14T18:46:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3c3cxQVpCNWowYkhUYVE5bDczNDZ5TnF3eG1WUmpOdjg1bGtqbHNENzNCRGE0QTYyQ2VGWW5iUjdGL1BoTjdFczFJZzhoTHlJZDZCblJmTHpraGhoMVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxMjA4CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC45LjAKZEFHekJ5NHMzdW85RkpGNGZ1TnZ2dW5MV3Z1WGJoM2czSVdXRjFYVmZGam1Gcy80SUVkbGtvZFhOUk8zZGZsOFE4a2FFYTg3bW15S0piYlpjWFkzQ0E9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.9.0/KMT%20Messsoftware_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czdMWDY1eTZSdGQ5Sk9Cb0daZVVzWVBWNnVBcWQ3ckFtTXlENFl0bjdBUVE0b1RwMHJnOHJoV1JNUDRjZGJtbXVFYVNHMjBwUENIdTJhU1dxbnBmNXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjczOTA4CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjEwLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTAuMAp5Q1ZoNVJwSFhwSXB1MXlZWVkrMzdEenkzSWk1YVVOZExaOTdYUXorZHROQWsyK1JiQlJzSUxObktSTy94SERPMFNIbHc4dlVZTHczL05GZWhFWU9BUT09Cg==",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.10.0/KMT%20Messsoftware_0.10.0_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czNjeEJsWEJRbFQzc1Jkb2MrMlZsTUdVMkloejdtOVZHbVBXVXVLWEdHb090OEt6elRyeGRsdHZaaHdzdzhNaTdnQXdpOEhRTDRCRGQxaWJvWnBQaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxMzA3CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKS1hqNlZjdVAwKzQzTUlNQUsvd3UveVo1SHFoWmc2Mi9WT1czL1hyRWpFVWtia3dHdG5CaDFzUXZ6QmFsbHlaRjlwbDJ3UFczNEx4ZkJTVlFqNkRwQ1E9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.9.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czZkTjFvRjhwdURnQTYwYVk2NjlxMW5mUWtxN2RwZGVNSTg5Vytqa0ZidXZqdFNXZlpob1g0ZkZoVmdaV3ZUZkRUNG05YXBaTTM0Vll3ZUQyUC9XTndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjczOTgzCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4wCndjK2U3SUFVTnBUZWF1blloR3EzdmdDenNYNnlBa21objI3V0Fsa1oxN0pJano3a1NaTWc0UEV2cSt2ZkY3THR0UWo4NTZGaGRwWDNsYnR0VDBQYkNRPT0K",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.10.0/KMT%20Messsoftware.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czNjeEJsWEJRbFQzc1Jkb2MrMlZsTUdVMkloejdtOVZHbVBXVXVLWEdHb090OEt6elRyeGRsdHZaaHdzdzhNaTdnQXdpOEhRTDRCRGQxaWJvWnBQaFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkxMzA3CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC45LjAKS1hqNlZjdVAwKzQzTUlNQUsvd3UveVo1SHFoWmc2Mi9WT1czL1hyRWpFVWtia3dHdG5CaDFzUXZ6QmFsbHlaRjlwbDJ3UFczNEx4ZkJTVlFqNkRwQ1E9PQo=",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.9.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czZkTjFvRjhwdURnQTYwYVk2NjlxMW5mUWtxN2RwZGVNSTg5Vytqa0ZidXZqdFNXZlpob1g0ZkZoVmdaV3ZUZkRUNG05YXBaTTM0Vll3ZUQyUC9XTndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjczOTgzCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4wCndjK2U3SUFVTnBUZWF1blloR3EzdmdDenNYNnlBa21objI3V0Fsa1oxN0pJano3a1NaTWc0UEV2cSt2ZkY3THR0UWo4NTZGaGRwWDNsYnR0VDBQYkNRPT0K",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.10.0/KMT%20Messsoftware.app.tar.gz"
     }
   }
 }
