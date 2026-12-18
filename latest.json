@@ -1,19 +1,19 @@
 {
-  "version": "0.12.0",
-  "notes": "- **Ohne Werkzeug misst ein Klick auf eine Kante gleich das ganze Element** –\n  wie mit dem Finger. Mitten in eine große Bohrung geklickt entsteht nichts,\n  unten steht dann, wohin man klicken muss. Den Zauberstab gibt es nicht\n  mehr; der Finger kann es besser.\n- **Kreis und Bogen sind jetzt ein Werkzeug „Kreis/Bogen“** (Taste K, B geht\n  auch): Rundum geklickt – mehr als die Hälfte – wird es ein Kreis, nur ein\n  Stück geklickt ein Bogen. An der Maus steht vorher, was es wird.\n- **Beschriftungen liegen nicht mehr übereinander.** Jedes Schild im Bild\n  sucht sich selbst einen freien Platz – neben der Bohrung statt mitten\n  drin, Maßlinien, die aufeinanderlägen, rücken parallel weg. Was schon\n  steht, bleibt stehen, wenn ein neues Maß dazukommt.\n- **Schild wegziehen:** Steht eine Beschriftung ungünstig, zieht man sie\n  einfach mit der Maus woanders hin. Bei einem Abstand wandert die Maßlinie\n  mit, bei Ø, R und Winkel zeigt eine feine Linie, wozu das Schild gehört.\n  Doppelklick aufs Schild stellt es wieder automatisch. Der Platz bleibt\n  beim Zoomen, im gespeicherten Bild und beim Weitermessen aus „Aufnahmen“.",
-  "pub_date": "2026-12-14T21:30:19Z",
+  "version": "0.13.0",
+  "notes": "- **Kamera erst nach dem Programmstart eingesteckt? Das Bild kommt von\n  selbst.** Steht oben „Kamera nicht verfügbar“, schaltet das Programm auf\n  die Kamera, sobald sie angeschlossen ist – ein Neustart ist nicht mehr\n  nötig. Das gilt für USB-Kameras wie die von The Imaging Source genauso wie\n  für Industriekameras von Hikrobot.\n- **Kamera abgezogen:** Statt eines stehengebliebenen Bildes steht jetzt da,\n  dass die Kamera getrennt wurde. Wieder eingesteckt, läuft das Bild weiter.\n- **Updates kommen auch an, wenn das Netz beim Hochfahren noch fehlt:** Klappt\n  die Suche nach einer neuen Version nicht, versucht es das Programm nach\n  zehn Minuten noch einmal statt erst nach vier Stunden.",
+  "pub_date": "2026-12-18T09:32:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czdkZk9LZ3Y0WFdBc21vb2gzQWorNnhxeGpSRGwrRGFjYkQ0UjZxVkxUY2pBYjlzYjZUM1JIMlloMGJrd29heFdOWHcvZ21MR3JFY2JiN3BjQzRTRnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgzNzI1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjEyLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMAp1RFlSajVwTnVENVBNUENwV20zRGJqcW9SN0taa0ZnN0FQTzBjZ2tlZUVBdTlONUYraFlqOTYydWxkTWVOUnpDYVJGQVdSdUdxdzdOMW51Ym0xWm9DQT09Cg==",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.12.0/KMT%20Messsoftware_0.12.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czh3MEZ2NGNFT2lLNkh5cE5PNTNpTkRHbHg3a053enhncjVpa1pqZ0Qyc0RsaTcwN1VnZWFPdDEzaS9Qamg5SzNzNzRDU0x2TFlPV1ZmUmRPZ1lwMWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg0MjUzCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjEzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMApWODZrNkFFbkFkOC9YR2FiUUs4eFFlNi83NVp6TkoyYVNRbEFrU1BITEozbFVBZ2RONlBWRFBtSEZuelJseE8vRDc2ZGZnVVpWenFmQ3NVWUk5TWdEdz09Cg==",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.13.0/KMT%20Messsoftware_0.13.0_x64-setup.exe"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czFIZGFaSE0rcFdsbDJzaTNWblRVNmJkeWNlcXVhSlU1eXRBV0F2cG1LelpXWUxERk8rNGxyUEU1TFpQSUdUZm9VbmRuYm1mWlV6dC9SMHF3TlVpV2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgzODE1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMi4wCkpqWWFFaFA3SDNrQW9IZXI3TDA4ZHVZWm43RlZyc1VOL0VyVWhFYm5pZHdIdnNzdWtKWE9VNW0wdWZUZVduV0xZU1N1SjJRcGpqcUdBV1p6ZzNENUNRPT0K",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.12.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czJEWmhMcHNMRnFFUXZCT3I4eXlZOC9VRlFOOGJoQkJ1TmdVSWJqUzFSMFlMS0lQaTdYZUUzaklQSzRDN0lxdTNBVGhqbGhmTlZ4a0ZnbHZGYzloTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg2MzY5CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4wCk9uM01WNUUvYmoxQVgwOHFDQnJmR3pITFdCNm5XVitwUkI3ZXM0aG85b0dkTUVDYVJ4ME9BY2V1WnFEL29PVTBKbWM5UU1Ec3ZDTE40dWE0VjhqeUJnPT0K",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.13.0/KMT%20Messsoftware.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czFIZGFaSE0rcFdsbDJzaTNWblRVNmJkeWNlcXVhSlU1eXRBV0F2cG1LelpXWUxERk8rNGxyUEU1TFpQSUdUZm9VbmRuYm1mWlV6dC9SMHF3TlVpV2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgzODE1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMi4wCkpqWWFFaFA3SDNrQW9IZXI3TDA4ZHVZWm43RlZyc1VOL0VyVWhFYm5pZHdIdnNzdWtKWE9VNW0wdWZUZVduV0xZU1N1SjJRcGpqcUdBV1p6ZzNENUNRPT0K",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.12.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czJEWmhMcHNMRnFFUXZCT3I4eXlZOC9VRlFOOGJoQkJ1TmdVSWJqUzFSMFlMS0lQaTdYZUUzaklQSzRDN0lxdTNBVGhqbGhmTlZ4a0ZnbHZGYzloTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg2MzY5CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4wCk9uM01WNUUvYmoxQVgwOHFDQnJmR3pITFdCNm5XVitwUkI3ZXM0aG85b0dkTUVDYVJ4ME9BY2V1WnFEL29PVTBKbWM5UU1Ec3ZDTE40dWE0VjhqeUJnPT0K",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.13.0/KMT%20Messsoftware.app.tar.gz"
     }
   }
 }
