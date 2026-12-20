@@ -1,19 +1,11 @@
 {
-  "version": "0.13.0",
-  "notes": "- **Kamera erst nach dem Programmstart eingesteckt? Das Bild kommt von\n  selbst.** Steht oben „Kamera nicht verfügbar“, schaltet das Programm auf\n  die Kamera, sobald sie angeschlossen ist – ein Neustart ist nicht mehr\n  nötig. Das gilt für USB-Kameras wie die von The Imaging Source genauso wie\n  für Industriekameras von Hikrobot.\n- **Kamera abgezogen:** Statt eines stehengebliebenen Bildes steht jetzt da,\n  dass die Kamera getrennt wurde. Wieder eingesteckt, läuft das Bild weiter.\n- **Updates kommen auch an, wenn das Netz beim Hochfahren noch fehlt:** Klappt\n  die Suche nach einer neuen Version nicht, versucht es das Programm nach\n  zehn Minuten noch einmal statt erst nach vier Stunden.",
-  "pub_date": "2026-12-18T09:32:54Z",
+  "version": "0.14.0",
+  "notes": "- Neu unter Einstellungen → Programm: **„Fehlerbericht“**. Ein Klick legt eine Datei auf den Desktop, in der alles steht, was man zur Fehlersuche an der Kamera braucht. Die Datei einfach an KMT schicken.\n- Das Programm schreibt jetzt genauer mit, was mit der Kamera passiert, und hebt es länger auf.",
+  "pub_date": "2026-12-20T13:27:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czh3MEZ2NGNFT2lLNkh5cE5PNTNpTkRHbHg3a053enhncjVpa1pqZ0Qyc0RsaTcwN1VnZWFPdDEzaS9Qamg5SzNzNzRDU0x2TFlPV1ZmUmRPZ1lwMWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg0MjUzCWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjEzLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTMuMApWODZrNkFFbkFkOC9YR2FiUUs4eFFlNi83NVp6TkoyYVNRbEFrU1BITEozbFVBZ2RONlBWRFBtSEZuelJseE8vRDc2ZGZnVVpWenFmQ3NVWUk5TWdEdz09Cg==",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.13.0/KMT%20Messsoftware_0.13.0_x64-setup.exe"
-    },
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czJEWmhMcHNMRnFFUXZCT3I4eXlZOC9VRlFOOGJoQkJ1TmdVSWJqUzFSMFlMS0lQaTdYZUUzaklQSzRDN0lxdTNBVGhqbGhmTlZ4a0ZnbHZGYzloTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg2MzY5CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4wCk9uM01WNUUvYmoxQVgwOHFDQnJmR3pITFdCNm5XVitwUkI3ZXM0aG85b0dkTUVDYVJ4ME9BY2V1WnFEL29PVTBKbWM5UU1Ec3ZDTE40dWE0VjhqeUJnPT0K",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.13.0/KMT%20Messsoftware.app.tar.gz"
-    },
-    "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czJEWmhMcHNMRnFFUXZCT3I4eXlZOC9VRlFOOGJoQkJ1TmdVSWJqUzFSMFlMS0lQaTdYZUUzaklQSzRDN0lxdTNBVGhqbGhmTlZ4a0ZnbHZGYzloTWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg2MzY5CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xMy4wCk9uM01WNUUvYmoxQVgwOHFDQnJmR3pITFdCNm5XVitwUkI3ZXM0aG85b0dkTUVDYVJ4ME9BY2V1WnFEL29PVTBKbWM5UU1Ec3ZDTE40dWE0VjhqeUJnPT0K",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.13.0/KMT%20Messsoftware.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czZUbnlSMGoxZzZxN2NXWlo2SmJJd0JKbWtHK205R2Z0NzJ3Um1aMm1IWFNZQkZvV3ltWEVLTkpjS3dEOGs1RVlUNm50dkZPanE3WGg0SzJjdExtR0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzczMDY1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMApqUldwNldzNkdRZ1h5UGYxQ2JkZ0hlTG01VGkyZWVIMis4SnlQQ2dFMmFIelFPSnVPOG94VUJGR0IzTHpPaGpOaEVMczlwUkR4MVNNaUh3bzZQNjVDdz09Cg==",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.14.0/KMT%20Messsoftware_0.14.0_x64-setup.exe"
     }
   }
 }
