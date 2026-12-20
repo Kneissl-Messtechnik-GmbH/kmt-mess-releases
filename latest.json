@@ -1,11 +1,19 @@
 {
   "version": "0.15.0",
   "notes": "- **Bildeinstellungen für die Kamera:** Unter Einstellungen → Kamera lassen sich jetzt Belichtungszeit, Verstärkung, Weißabgleich, Helligkeit, Kontrast, Schärfe und mehr einstellen — je nachdem, was die Kamera kann. Oben ist eine kleine Vorschau, damit man sieht, was man tut. Die Werte merkt sich das Programm für jede Kamera.\n- **Bild spiegeln:** Waagrecht und senkrecht, jeweils mit einem Schalter. Gilt auch für Standbild und gespeicherte Aufnahmen.\n- „Zurücksetzen“ stellt die Kamera wieder so ein, wie sie anfangs war.",
-  "pub_date": "2026-12-20T15:00:04Z",
+  "pub_date": "2026-12-20T22:29:18Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3cy9TM3lBVjRmQkV6TW04RGcvZU5PMkVrRlB0NUdoZGI0bUhsbHBWU1dTVVJFUjFTS0pLeTJyUGxnRG12QVpjRzRwMEZhYnpJcHAvYWZVSHRnSVk5OWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc4Njc1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMAprMDR5TG1jR2oyS3BpeEg2RGdWZ3V6RHI0ZVIydHFtMlZ4VDdPU1ZaSEpIbDI3YW9HbGVaR2NlNEZDN1RmeEZQc2pmeEJRdnhWL3dGcG12OXBXSEpDdz09Cg==",
       "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.15.0/KMT%20Messsoftware_0.15.0_x64-setup.exe"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3cys0WEphY215OTZaNElZc0J3SUJ3WmFpZ1dyS3ZSWktYMGxmZnp0K0kxbXlLY2JwNXpKZUV4ZytZN2UxOE40NVFQYVE2SmZjdkdkWlE2U2QwVFhhR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA1NzQ4CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xNS4wCjNZR2Y3eEd6eU5yV2RlTFJhWnBVLzcxc1J1WSthdVp0RzR6ZW9rV0svem5pQWlDb05oVHQ0YnhjdzF4QkJyVUtrNFRnTEFlcTVBSHFFLzRXZWlXQkF3PT0K",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.15.0/KMT%20Messsoftware.app.tar.gz"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3cys0WEphY215OTZaNElZc0J3SUJ3WmFpZ1dyS3ZSWktYMGxmZnp0K0kxbXlLY2JwNXpKZUV4ZytZN2UxOE40NVFQYVE2SmZjdkdkWlE2U2QwVFhhR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA1NzQ4CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZS5hcHAudGFyLmd6CXZlcnNpb246MC4xNS4wCjNZR2Y3eEd6eU5yV2RlTFJhWnBVLzcxc1J1WSthdVp0RzR6ZW9rV0svem5pQWlDb05oVHQ0YnhjdzF4QkJyVUtrNFRnTEFlcTVBSHFFLzRXZWlXQkF3PT0K",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.15.0/KMT%20Messsoftware.app.tar.gz"
     }
   }
 }
