@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
-  "notes": "- Neu unter Einstellungen → Programm: **„Fehlerbericht“**. Ein Klick legt eine Datei auf den Desktop, in der alles steht, was man zur Fehlersuche an der Kamera braucht. Die Datei einfach an KMT schicken.\n- Das Programm schreibt jetzt genauer mit, was mit der Kamera passiert, und hebt es länger auf.",
-  "pub_date": "2026-12-20T13:27:35Z",
+  "version": "0.15.0",
+  "notes": "- **Bildeinstellungen für die Kamera:** Unter Einstellungen → Kamera lassen sich jetzt Belichtungszeit, Verstärkung, Weißabgleich, Helligkeit, Kontrast, Schärfe und mehr einstellen — je nachdem, was die Kamera kann. Oben ist eine kleine Vorschau, damit man sieht, was man tut. Die Werte merkt sich das Programm für jede Kamera.\n- **Bild spiegeln:** Waagrecht und senkrecht, jeweils mit einem Schalter. Gilt auch für Standbild und gespeicherte Aufnahmen.\n- „Zurücksetzen“ stellt die Kamera wieder so ein, wie sie anfangs war.",
+  "pub_date": "2026-12-20T15:00:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3czZUbnlSMGoxZzZxN2NXWlo2SmJJd0JKbWtHK205R2Z0NzJ3Um1aMm1IWFNZQkZvV3ltWEVLTkpjS3dEOGs1RVlUNm50dkZPanE3WGg0SzJjdExtR0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzczMDY1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjE0LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTQuMApqUldwNldzNkdRZ1h5UGYxQ2JkZ0hlTG01VGkyZWVIMis4SnlQQ2dFMmFIelFPSnVPOG94VUJGR0IzTHpPaGpOaEVMczlwUkR4MVNNaUh3bzZQNjVDdz09Cg==",
-      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.14.0/KMT%20Messsoftware_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa2tNLzlQc3R3cy9TM3lBVjRmQkV6TW04RGcvZU5PMkVrRlB0NUdoZGI0bUhsbHBWU1dTVVJFUjFTS0pLeTJyUGxnRG12QVpjRzRwMEZhYnpJcHAvYWZVSHRnSVk5OWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc4Njc1CWZpbGU6S01UIE1lc3Nzb2Z0d2FyZV8wLjE1LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTUuMAprMDR5TG1jR2oyS3BpeEg2RGdWZ3V6RHI0ZVIydHFtMlZ4VDdPU1ZaSEpIbDI3YW9HbGVaR2NlNEZDN1RmeEZQc2pmeEJRdnhWL3dGcG12OXBXSEpDdz09Cg==",
+      "url": "https://github.com/Kneissl-Messtechnik-GmbH/kmt-mess-releases/raw/main/releases/0.15.0/KMT%20Messsoftware_0.15.0_x64-setup.exe"
     }
   }
 }
